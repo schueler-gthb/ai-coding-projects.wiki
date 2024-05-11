@@ -8,3 +8,5 @@ Welcome to the ai-coding-projects wiki!
 * [Insertion Sort Algorithm](https://github.com/schueler-gthb/ai-coding-projects/wiki/Insertion-Sort-Algorithm)
 
 [3. Data Science](https://github.com/schueler-gthb/applied-data-science/blob/main/README.md)
+
+[4. Machine Learning and Deep Learning](https://github.com/schueler-gthb/ai-coding-projects/wiki/Machine-Learning-and-Deep-Learning)
