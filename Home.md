@@ -1,10 +1,14 @@
 Welcome to the ai-coding-projects wiki!
 
 # Content 
-1. Data Structures and Algorithms Code 
-* [Bubble Sort Algorithm](https://github.com/schueler-gthb/ai-coding-projects)
-* [Selection Sort Algorithm](https://github.com/schueler-gthb/ai-coding-projects)
+## [Professor Wealth Wizard](https://huggingface.co/spaces/schueler7/Professor-Wealth-Wizard)
+Empowering individuals towards financial literacy. 
 
-[2. Data Science](https://github.com/schueler-gthb/ai-coding-projects)
+## [Doctologist](https://huggingface.co/spaces/schueler7/Doctologist)
+Aiding patients and doctors of DSD through a complex and still little-known field of medicine. 
 
-[3. Machine Learning and Deep Learning](https://github.com/schueler-gthb/ai-coding-projects)
+## [Robo Steuern](https://huggingface.co/spaces/schueler7/Robo-Steuern)
+Helping Germany become more tax-savvy.
+
+## [Earth Tutor](https://huggingface.co/spaces/schueler7/Earth-Tutor)
+Tutoring the changemakers of tomorrow in the field of sustainability. 
