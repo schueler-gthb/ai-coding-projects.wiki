@@ -1,4 +1,4 @@
-Welcome to the ai-coding-projects wiki!
+Welcome to the ai-coding-projects wiki! The following projects of mine all aim to tackle certain Sustainable Development Goals (SDGs) and make an impact in the world. They are still in the minimum viable product (MVP) phase. Stay tuned for updates!
 
 # Content 
 ## [Professor Wealth Wizard](https://huggingface.co/spaces/schueler7/Professor-Wealth-Wizard)
